@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sublime Doces – Cardápio digital e encomendas de Natal</title>
+<meta name="description" content="Bolos de pote, trufas, biscoitos amanteigados e encomendas de Natal. Peça pelo WhatsApp. Sublime Doces: pequenos momentos, grandes sabores.">
+<meta property="og:title" content="Sublime Doces – Cardápio digital">
+<meta property="og:description" content="Pequenos momentos, grandes sabores. Faça seu pedido pelo WhatsApp.">
+<meta property="og:image" content="assets/images/banner-doces.jpg">
+<meta name="theme-color" content="#f7f0e6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+<a class="skip" href="#cardapio">Ir para o cardápio</a>
+
+<header class="header">
+  <a class="logo" href="#inicio" aria-label="Sublime Doces – início"><img src="assets/images/logo.png" alt="Sublime Doces Confeitaria"></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#cardapio">Cardápio</a>
+    <a href="#natal">Encomendas de Natal</a>
+    <a href="#sobre">Sobre nós</a>
+    <a href="#contato">Contato</a>
+    <a class="btn btn-wa" data-wa="geral" href="#" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+  </nav>
+  <button class="cart-btn" id="cartBtn" aria-label="Abrir carrinho">🛒 <span id="cartCount">0</span></button>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-text">
+    <p class="tagline">Pequenos momentos, grandes sabores.</p>
+    <h1>Uma pausa deliciosa para adoçar seu dia!</h1>
+    <p>Doces preparados com carinho para transformar pequenos momentos em grandes experiências.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#cardapio">Conheça nosso cardápio</a>
+      <a class="btn btn-ghost" href="#natal">Faça sua encomenda</a>
+    </div>
+  </div>
+</section>
+
+<section class="natal" id="natal">
+  <div class="natal-banner">
+    <span class="stars" aria-hidden="true">✦ ✧ ✦</span>
+    <h2>UM NATAL MAIS DOCE COMEÇA AQUI!</h2>
+    <p>Surpreenda sua família e seus convidados com doces e sobremesas preparados com carinho. Conheça nossas opções especiais para deixar sua celebração ainda mais deliciosa!</p>
+    <a class="btn btn-gold" href="#natal-produtos">Fazer encomenda de Natal</a>
+  </div>
+  <div class="container" id="natal-produtos">
+    <div class="chips" id="natalFilters" role="group" aria-label="Categorias de Natal"></div>
+    <div class="grid" id="natalGrid"></div>
+    <aside class="info-natal">
+      <h3>Como funcionam as encomendas</h3>
+      <ul>
+        <li>Produtos natalinos preparados sob encomenda.</li>
+        <li>Consulte a disponibilidade de datas.</li>
+        <li>Encomenda confirmada mediante pagamento de sinal.</li>
+        <li>Data de retirada ou entrega combinada previamente.</li>
+        <li>Atendimento pelo WhatsApp.</li>
+      </ul>
+      <p class="callout">Garanta sua encomenda com antecedência e deixe o Natal ainda mais especial!</p>
+    </aside>
+  </div>
+</section>
+
+<section class="container menu" id="cardapio">
+  <h2>Nosso Cardápio</h2>
+  <p class="sub">Escolha seu doce favorito e permita-se viver esse momento delicioso.</p>
+  <div class="chips" id="menuFilters" role="group" aria-label="Categorias do cardápio"></div>
+  <div class="grid" id="menuGrid" aria-live="polite"></div>
+</section>
+
+<section class="about" id="sobre">
+  <div class="container about-in">
+    <img src="assets/images/sobre.png" alt="Doces artesanais da Sublime Doces" loading="lazy" data-fallback>
+    <div>
+      <h2>Feito com carinho, pensado para adoçar seus momentos.</h2>
+      <p>A Sublime Doces acredita que os pequenos momentos merecem sabores especiais. Cada doce é preparado com carinho e dedicação para proporcionar experiências deliciosas e tornar suas ocasiões ainda mais especiais.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="contato">
+  <h2>Entrega e atendimento</h2>
+  <ul class="info-grid" id="infoGrid"></ul>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-brand">
+      <a class="footer-logo" href="#inicio" aria-label="Sublime Doces – voltar ao início"><img src="assets/images/logo-claro.png" alt="Sublime Doces Confeitaria" loading="lazy"></a>
+      <p>Pequenos momentos, grandes sabores.</p>
+      <p><a id="igLink" href="#" target="_blank" rel="noopener">Instagram</a></p>
+      <a class="btn btn-wa" data-wa="geral" href="#" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+    </div>
+    <nav class="footer-nav" aria-label="Rodapé">
+      <h4>Navegue</h4>
+      <a href="#inicio">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#natal">Encomendas de Natal</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="footer-info">
+      <h4>Entrega e pedidos</h4>
+      <p class="small" id="footDelivery"></p>
+    </div>
+  </div>
+  <p class="small footer-copy">© <span id="year"></span> Sublime Doces. Todos os direitos reservados.</p>
+</footer>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="cart" id="cart" aria-label="Carrinho" aria-hidden="true">
+  <div class="cart-head"><h3>Seu pedido</h3><button id="cartClose" aria-label="Fechar carrinho">✕</button></div>
+  <div id="cartItems"></div>
+  <div class="cart-foot">
+    <p id="cartTotal"></p>
+    <p class="small" id="cartWarn"></p>
+    <button class="btn btn-wa" id="checkout">Finalizar pelo WhatsApp</button>
+  </div>
+</aside>
+
+<script src="js/script.js"></script>
+</body>
+</html>
